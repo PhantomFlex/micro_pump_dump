@@ -37,7 +37,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-`ccxt.pro` / `ccxtpro` must be available to your environment for live streams.
+`ccxt.pro` is provided by the regular `ccxt>=4.0.0` package from PyPI. Do not
+install the old standalone `ccxtpro` package or the deprecated private git
+package. See `docs/INSTALL_CCXT_PRO.md` for the exact install notes.
 
 ## Paper Trading Scanner
 
