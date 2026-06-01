@@ -1,0 +1,1 @@
+ccxtpro @ git+https://github.com/kroitor/ccxt.pro.git#subdirectory=python
